@@ -1,0 +1,6 @@
+This is a complete Workout Tracker web application using a full Node.js, Express.js with EJS, MongoDB Atlas, and Bootstrap 5 tech stack. In the application, users can register and securely log in with hashed passwords using bcrypt. 
+Full CRUD for workouts is possible, which will have a title, workout type (Cardio, Strength, Flexibility, Other), duration in minutes, date, and notes if desired.
+Each authenticated user can create workouts and only edit or delete their workouts.
+This application uses express-session for login persistence, uses Mongoose to create models for the database, and uses shared EJS partials to keep the same header, footer, and navigation across all pages.
+Dark blue gradient color theme with white Bootstrap cards for forms provides good readability for the user and keeps things clean and professional. There is also a public All Workouts page to meet the requirements of this assignment and the rest of the routes are protected so only logged-in users can manage workouts. 
+The project uses environment variables to securely store the MongoDB connection string and Express session secret. Therefore, this project completes an authenticated Express/MongoDB web application for INFR 3120 Assignment 3.
